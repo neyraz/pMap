@@ -15,6 +15,13 @@ fetches records from NCBI, ENA, Addgene or a URL when you ask it to).
 
 Uninstall: Edge → go to `edge://apps` → *Details* → *Uninstall*; Chrome → open pMap → *⋮* → *Uninstall pMap*.
 
+## If installing pMap replaces another of your apps
+Every app you host at `YOUR-USERNAME.github.io` shares one web address (origin). Chrome and Edge tell installed apps apart by the
+`id` line in their `manifest.webmanifest`, and a relative id like `"./"` always becomes `https://YOUR-USERNAME.github.io/`, the same
+for every app that uses it. pMap therefore has its own id, `pmap-plasmid-editor`. Give every other installable app of yours an id that is
+different too (for example `"id": "phylosense"` in the PhyloSense manifest). If two apps already replaced each other:
+uninstall them at `edge://apps` (or Chrome's `chrome://apps`), then open each one again and install it again.
+
 ## Use it without installing
 Download `index.html` and double-click it. It works offline in any modern browser.
 
