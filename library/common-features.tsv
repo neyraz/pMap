@@ -1,0 +1,57 @@
+name	type	group	source record and coordinates	matched as	length	feature annotated in the record	note
+AmpR	CDS	selection	J01749:c3293..4153	DNA + protein	861	CDS bla (translation identical to the record's)	β-lactamase (TEM-1), ampicillin / carbenicillin resistance
+AmpR promoter	promoter	selection	J01749:c4154..4258	DNA	105	regulatory contains the record's promoter P3 and Shine-Dalgarno site, ends where bla starts	promoter of the β-lactamase gene (105 bp upstream of bla)
+TetR	CDS	selection	J01749:86..1276	DNA + protein	1191	CDS tet (translation identical to the record's)	tetracycline efflux pump Tet(C) of pBR322
+CmR	CDS	selection	AY048742:c134..772	DNA + protein	639	CDS Tn9 (translation identical to the record's)	chloramphenicol acetyltransferase, as annotated in pKD3
+KanR/NeoR	CDS	selection	V00618:151..945	DNA + protein	795	CDS neomycin phosphotransferase (translation identical to the record's)	aminoglycoside phosphotransferase aph(3')-II (nptII) of Tn5: kanamycin, neomycin, G418
+SpecR/StrepR	CDS	selection	X03043:82..870	DNA + protein	789	CDS unnamed protein product; put. streptomycin adenylyltransferase (aa 1-262) (translation identical to the record's)	aminoglycoside adenylyltransferase aadA of Tn7: spectinomycin and streptomycin
+HygR	CDS	selection	K01193:211..1236	DNA + protein	1026	CDS hph (translation identical to the record's)	hygromycin B phosphotransferase (hph)
+PuroR	CDS	selection	M25346:254..853	DNA + protein	600	CDS pac (translation identical to the record's)	puromycin N-acetyltransferase (pac)
+ZeoR	CDS	selection	X52869:3..377	DNA + protein	375	CDS unnamed protein product; ble protein (AA 1-124) (translation identical to the record's)	Sh ble, bleomycin / zeocin resistance
+sacB	CDS	selection	X02730:464..1885	DNA + protein	1422	CDS levansucrase (translation identical to the record's)	levansucrase of Bacillus subtilis; sucrose sensitivity for counter-selection
+pUC/pMB1 ori	rep_origin	origin	L09137:c867..1455	DNA	589	rep_origin 589 bp, 99.8% identical to pBR322 2534..3122, which holds the record's origin (2535)	high-copy ColE1-type origin (589 bp, as in pUC19)
+p15A ori	rep_origin	origin	X06403:581..1493	DNA	913	rep_origin p15A origin of replication	medium-copy p15A origin region, as annotated in pACYC184
+f1 ori	rep_origin	origin	U47295:4072..4527	DNA	456	rep_origin f1 origin	f1 phage origin for single-strand production (456 bp)
+R6K γ ori	rep_origin	origin	AY048742:1047..1446	DNA	400	rep_origin R6K gamma replication origin	R6K origin; needs the π protein (pir), used in suicide vectors
+RP4 oriT	oriT	origin	FJ437239:3454..3523	DNA	70	oriT RP4 oriT	origin of conjugative transfer of plasmid RP4 (70 bp)
+oriR101	rep_origin	origin	AY048746:4450..5190	DNA	741	rep_origin oriR101	temperature-sensitive pSC101 origin (with repA101)
+RepA101(ts)	CDS	origin	AY048746:c3496..4446	DNA + protein	951	CDS repA101 protein (translation identical to the record's)	temperature-sensitive pSC101 replication protein
+pBBR1 Rep	CDS	origin	X66730:1793..2455	DNA + protein	663	CDS Rep (translation identical to the record's)	replication protein of the broad-host-range plasmid pBBR1
+lacI	CDS	regulation	J01636:79..1161	DNA + protein	1083	CDS lacI (translation identical to the record's)	lac repressor
+lac promoter	promoter	regulation	J01636 (found 1 x)	DNA	31		wild-type lac promoter (31 bp)
+lac operator	protein_bind	regulation	J01636 (found 1 x)	DNA	21		lac operator O1 (21 bp), LacI binding site
+tac promoter	promoter	regulation	U13853:183..211	DNA	29	regulatory tac promoter for inducible expression of glutathione S-transferase	hybrid trp-lac promoter, as annotated in pGEX-4T-1
+araC	CDS	regulation	AY048746:c11..889	DNA + protein	879	CDS araC protein (translation identical to the record's)	arabinose-responsive regulator AraC
+PBAD	promoter	regulation	X81837:1250..1277	DNA	28	regulatory PBAD promoter	arabinose-inducible araBAD promoter, as annotated in pBAD24
+T7 promoter	promoter	regulation	V01146 (found 7 x)	DNA	19		bacteriophage T7 class III promoter (19 bp)
+T7 terminator	terminator	regulation	V01146 (found 1 x)	DNA	48		bacteriophage T7 transcription terminator Tφ
+T3 promoter	promoter	regulation	NC_003298 (found 3 x)	DNA	20		bacteriophage T3 promoter (20 bp)
+SP6 promoter	promoter	regulation	AY288927 (found 3 x)	DNA	18		bacteriophage SP6 promoter (18 bp)
+rrnB T1/T2 terminators	terminator	regulation	AY048742:2523..2782	DNA	260	regulatory rrnB transcription terminator	E. coli rrnB transcription terminators (260 bp), as annotated in pKD3
+SV40 polyA	terminator	regulation	U47295:1772..1993	DNA	222	regulatory SV40 late poly(A) signal	SV40 late polyadenylation signal (222 bp), as annotated in pGL3
+CMV enhancer	regulatory	regulation	U55762:1..364	DNA	364	regulatory directly upstream of the annotated CMV promoter; enhancer + promoter found inside pCMV-BD CMV region 1..602	human cytomegalovirus immediate-early enhancer (first 364 bp, as in pEGFP-N1)
+CMV promoter	promoter	regulation	MZ220611:2054..2257	DNA	204	regulatory CMV promoter	human cytomegalovirus immediate-early promoter (204 bp), as annotated in pCMV-mCherry
+SV40 promoter/ori	promoter	regulation	AF151088:2240..2631	DNA	392	misc_feature SV40 early promoter and origin of replication	SV40 early promoter with its 72-bp repeats and origin of replication, as annotated in pCMV-BD
+FRT	protein_bind	site	AY048743 (found 2 x)	DNA	34		FLP recombinase target (34 bp)
+loxP	protein_bind	site	X03453 (found 1 x)	DNA	34		Cre recombinase target (34 bp)
+M13 fwd	primer_bind	site	L09137 (found 1 x)	DNA	16		M13 forward (-20) sequencing primer site
+M13 rev	primer_bind	site	L09137 (found 1 x)	DNA	17		M13 reverse sequencing primer site
+EGFP	CDS	reporter	U55762:679..1398	DNA + protein	720	CDS egfp (translation identical to the record's)	enhanced green fluorescent protein
+GFP	CDS	reporter	M62653:26..742	DNA + protein	717	CDS GFP (translation identical to the record's)	wild-type Aequorea victoria green fluorescent protein
+mCherry	CDS	reporter	AY678264:1..711	DNA + protein	711	CDS mCherry; engineered variant of monomeric red fluorescent protein mRFP1 in GenBank Accession Number AF506027; N- and C-termini replaced with equivalent residues from EGFP (translation identical to the record's)	monomeric red fluorescent protein mCherry (Shaner et al. 2004)
+luc+	CDS	reporter	U47295:88..1740	DNA + protein	1653	CDS luc+ (translation identical to the record's)	firefly luciferase, codon-modified (pGL3)
+lacZα	CDS	reporter	L09137:c146..469	DNA + protein	324		α-complementing fragment of β-galactosidase (blue-white screening)
+lacZ	CDS	reporter	J01636:1284..4358	DNA + protein	3075	CDS lacZ (translation identical to the record's)	β-galactosidase
+GST	CDS	tag	U13853:258..977	DNA + protein	720	CDS glutathione S-transferase (translation identical to the record's)	glutathione S-transferase of Schistosoma japonicum
+6xHis	protein tag	tag		peptide	6		polyhistidine tag (amino-acid level)
+FLAG	protein tag	tag		peptide	8		FLAG epitope tag (amino-acid level)
+HA	protein tag	tag		peptide	9		influenza hemagglutinin epitope tag (amino-acid level)
+Myc	protein tag	tag		peptide	10		human c-Myc epitope tag (amino-acid level)
+V5	protein tag	tag		peptide	14		V5 epitope tag (amino-acid level)
+Strep-tag II	protein tag	tag		peptide	8		Strep-tag II (amino-acid level)
+T7 tag	protein tag	tag		peptide	11		T7 gene 10 leader tag (amino-acid level)
+TEV site	protein_bind	tag		peptide	7		TEV protease cleavage site (cuts after Q) (amino-acid level)
+3C site	protein_bind	tag		peptide	8		human rhinovirus 3C (PreScission) cleavage site (amino-acid level)
+Thrombin site	protein_bind	tag		peptide	6		thrombin cleavage site (amino-acid level)
+Factor Xa site	protein_bind	tag		peptide	4		factor Xa cleavage site (amino-acid level)
+Enterokinase site	protein_bind	tag		peptide	5		enteropeptidase cleavage site (amino-acid level)

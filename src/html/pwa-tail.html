@@ -1,0 +1,11 @@
+<script>
+/* Installed-app extras (only when pMap is served from a web address, e.g. GitHub Pages):
+   - a service worker keeps a copy so pMap also opens offline;
+   - when installed, files opened from Windows ("Open with → pMap") are loaded. */
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+if ('launchQueue' in window) launchQueue.setConsumer(async params => {
+  const files = [];
+  for (const h of params.files || []) { try { const f = await h.getFile(); f._handle = h; files.push(f); } catch (e) {} }
+  if (files.length) handleFiles(files);
+});
+</script>
